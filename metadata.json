@@ -1,0 +1,6 @@
+{
+  "name": "Academic Verification System",
+  "description": "A secure, university-grade academic credential issuance and verification platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
